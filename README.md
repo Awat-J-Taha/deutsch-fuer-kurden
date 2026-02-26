@@ -1,6 +1,7 @@
 # 🇩🇪 Deutsch für Kurden |  ئەڵمانی بۆ کوردەکان
 
 > Deutsch lernen auf Kurdisch Sorani – spielerisch, offline und kostenlos.
+## 📸 Screenshots
 <img width="2880" height="1462" alt="Dashboard" src="https://github.com/user-attachments/assets/8ab72b99-95a8-40d2-ae97-6863fad2c180" />
 
 ## ✨ Features<img width="2880" height="1462" alt="Dashboard1" src="https://github.com/user-attachments/assets/1e6cb4ff-a6e2-446b-8658-d8a30dea099e" />
@@ -33,10 +34,6 @@ npm run dev
 ## 🎯 Warum dieses Projekt?
 
 Viele Kurden leben seit Jahren in Deutschland aber lernen die Sprache nur schwer – weil Lernmaterialien nicht in ihrer Muttersprache verfügbar sind. Diese App löst genau das.
-
-## 📸 Screenshots
-
-![Lektionen](screenshot-lessons.png)
 
 ---
 *Entwickelt von Awat J. Taha – Kiel, Deutschland*  
