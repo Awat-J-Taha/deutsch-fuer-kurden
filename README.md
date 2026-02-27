@@ -35,6 +35,24 @@ npm run dev
 
 Viele Kurden leben seit Jahren in Deutschland aber lernen die Sprache nur schwer – weil Lernmaterialien nicht in ihrer Muttersprache verfügbar sind. Diese App löst genau das.
 
+Doch dieses Projekt verfolgt ein weit größeres Ziel: **Es ist bewusst erweiterbar konzipiert.**
+
+Technisch gesehen können beliebig viele parallele Datensätze integriert werden – Vokabeln, Grammatikregeln, Fachterminologie, Dialekte – ganz ohne API und ohne Internetverbindung. Die Anwendung läuft vollständig lokal im Browser, basierend auf IndexedDB, und ist damit unabhängig von externen Diensten oder Serverinfrastrukturen.
+
+### 🌍 Die eigentliche Vision
+
+Es gibt bereits unzählige Übersetzungsapps. Dieses Projekt ist keine weitere davon.
+
+Das Ziel ist es, die **kurdische Sprache technisch und akademisch zu verankern** – so tief, dass sie in der digitalen Welt unverzichtbar wird. Kurdisch soll nicht nur übersetzt werden, sondern als vollwertige Wissenschafts- und Technologiesprache sichtbar sein.
+
+Durch die modulare Datensatzarchitektur kann diese Anwendung schrittweise ausgebaut werden zu:
+- einem **akademischen Fachlexikon** (Medizin, Recht, Informatik, Ingenieurwesen)
+- einem **linguistischen Referenzwerk** für Kurdisch Sorani und weitere Dialekte
+- einer **offline-fähigen Lernplattform** für Schulen, Universitäten und Selbstlernende
+- einem **technischen Standardwerk**, das kurdische Fachbegriffe in der digitalen Welt etabliert
+
+Diese Anwendung ist kein fertiges Produkt – sie ist eine **erweiterbare Infrastruktur**, die mit jedem neuen Datensatz mächtiger wird. Und das ganz ohne Abhängigkeit von kommerziellen APIs oder Cloud-Diensten.
+
 ---
 *Entwickelt von Awat J. Taha – Kiel, Deutschland*  
 *Kurdischer Entwickler | [GitHub](https://github.com/Awat-J-Taha)*
